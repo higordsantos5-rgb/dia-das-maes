@@ -1,0 +1,200 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #3f261b;
+  background: #fff8ee;
+  font-synthesis: none;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  font: inherit;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.heart {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  transform: rotate(-45deg);
+  background: rgba(228, 95, 120, 0.58);
+  filter: drop-shadow(0 10px 22px rgba(228, 95, 120, 0.25));
+}
+
+.heart::before,
+.heart::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: inherit;
+}
+
+.heart::before {
+  top: -10px;
+  left: 0;
+}
+
+.heart::after {
+  left: 10px;
+  top: 0;
+}
+
+.sparkle {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+}
+
+.sparkle::before,
+.sparkle::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  background: rgba(214, 169, 74, 0.75);
+  box-shadow: 0 0 24px rgba(214, 169, 74, 0.4);
+}
+
+.sparkle::before {
+  width: 2px;
+  height: 34px;
+}
+
+.sparkle::after {
+  width: 34px;
+  height: 2px;
+}
+
+.sparkle.tiny {
+  width: 22px;
+  height: 22px;
+  opacity: 0.62;
+}
+
+.sparkle.tiny::before {
+  height: 22px;
+}
+
+.sparkle.tiny::after {
+  width: 22px;
+}
+
+.mini-heart {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  transform: rotate(-45deg);
+  border-radius: 2px;
+  background: linear-gradient(135deg, rgba(228, 95, 120, 0.76), rgba(254, 205, 211, 0.72));
+  box-shadow: 0 12px 28px rgba(228, 95, 120, 0.2);
+}
+
+.mini-heart::before,
+.mini-heart::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: inherit;
+}
+
+.mini-heart::before {
+  left: 0;
+  top: -7px;
+}
+
+.mini-heart::after {
+  left: 7px;
+  top: 0;
+}
+
+.soft-flower {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  opacity: 0.58;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(214, 169, 74, 0.66) 0 3px, transparent 4px),
+    radial-gradient(circle at 50% 18%, rgba(254, 205, 211, 0.8) 0 7px, transparent 8px),
+    radial-gradient(circle at 82% 50%, rgba(254, 205, 211, 0.75) 0 7px, transparent 8px),
+    radial-gradient(circle at 50% 82%, rgba(254, 205, 211, 0.72) 0 7px, transparent 8px),
+    radial-gradient(circle at 18% 50%, rgba(254, 205, 211, 0.75) 0 7px, transparent 8px);
+  filter: drop-shadow(0 10px 18px rgba(122, 79, 52, 0.08));
+}
+
+.paper-dot {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: rgba(228, 95, 120, 0.48);
+  box-shadow:
+    22px 16px 0 rgba(214, 169, 74, 0.28),
+    -18px 28px 0 rgba(122, 79, 52, 0.12);
+}
+
+.paper-ribbon {
+  position: absolute;
+  width: 56px;
+  height: 18px;
+  border: 1px solid rgba(214, 169, 74, 0.28);
+  border-radius: 999px;
+  background: rgba(255, 250, 241, 0.36);
+  transform: rotate(-12deg);
+  box-shadow: 0 12px 24px rgba(122, 79, 52, 0.08);
+}
+
+.paper-sheet::before {
+  content: '';
+  position: absolute;
+  inset: 14px;
+  pointer-events: none;
+  border: 1px solid rgba(122, 79, 52, 0.14);
+  border-radius: 1rem;
+}
+
+.paper-sheet::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background:
+    linear-gradient(90deg, rgba(122, 79, 52, 0.08) 0 1px, transparent 1px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.48), transparent 34%);
+  background-size: 22px 100%, 100% 100%;
+  mix-blend-mode: multiply;
+  opacity: 0.42;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
